@@ -1,0 +1,194 @@
+{
+ "654": {
+  "case_id": 654,
+  "gold_diagnosis": "epinephrine toxicity",
+  "retrieved_reasoning": [
+   {
+    "score": 0.1148,
+    "case_id": 9360,
+    "diagnosis": "pheochromocytoma",
+    "step": "1. Anxiety-induced hypertension \u2014 \u201cThe patient entered the operating room with mild tachycardia and hypertension which was attributed to anxiety, therefore midazolam and fentanyl were administered immediately upon arrival, though without any effect on blood pressure or heart rate.\u201d"
+   },
+   {
+    "score": 0.1034,
+    "case_id": 8040,
+    "diagnosis": "anaplastic astrocytoma",
+    "step": "2. Orthostatic hypotension was excluded as the patient had similar lying and standing blood pressures with no heart rate change \u2014 \u201cLying and standing blood pressures were 170/100 and 160/100, respectively. His heart rate was 54\u2009bpm without orthostatic changes.\u201d"
+   },
+   {
+    "score": 0.1,
+    "case_id": 9794,
+    "diagnosis": "CarotidSinusSyndrome",
+    "step": "3. Orthostatic hypotension was considered given the blood pressure drop on standing, but the minimal heart-rate increase suggested an impaired reflex rather than primary orthostatic hypotension \u2014 \u201che was orthostatic with a decrease in blood pressure from 122/52 to 95/48 and increase in heart rate from 54 bpm to 59 bpm \u2026\u201d"
+   },
+   {
+    "score": 0.0853,
+    "case_id": 138,
+    "diagnosis": "Amniotic fluid embolism",
+    "step": "5. High spinal anesthesia with vasomotor block was considered for hypotension and respiratory compromise but excluded by technique and block level \u2014 \u201c\u2026we administered a much lower dose of local anesthetic (8 mg of 0.75% ropivacaine), the level of sensory anesthesia never extended above T4 and the patient was well hydrated prior to and during surgery.\u201d"
+   },
+   {
+    "score": 0.0815,
+    "case_id": 8487,
+    "diagnosis": "sump syndrome",
+    "step": "2. Recurrent choledocholithiasis was considered given his history and the presence of debris in the CBD remnant but was questioned because multiple ERCPs yielded only short\u2010term relief \u2014 \u201cHe initially had resolution of his symptoms, but after several months he developed recurrence of the RUQ pain and eventually underwent two further ERCPs with similar findings and only short\u2010term resolution of his pain.\u201d"
+   },
+   {
+    "score": 0.08,
+    "case_id": 11006,
+    "diagnosis": "Non-secretory multiple myeloma",
+    "step": "2. Infection was considered given fever and elevated CRP but was excluded after antibiotic therapy failed and cultures were negative \u2014 \u201can antibiotic (levofloxacin) had been administered for several days, her symptoms persisted\u2026Two sets of blood cultures were negative.\u201d"
+   },
+   {
+    "score": 0.0794,
+    "case_id": 8978,
+    "diagnosis": "PosteriorScleritis",
+    "step": "1. Acute angle closure crisis was the initial diagnosis because of an elevated intraocular pressure and a shallow anterior chamber on gonioscopy \u2014 \u201cOur initial diagnosis was AACC of OS, and the patient was immediately treated with timolol\u2026 After 30 min, IOP dropped to 25 mm Hg, and the patient started to feel better\u2026\u201d"
+   },
+   {
+    "score": 0.0787,
+    "case_id": 10522,
+    "diagnosis": "Leptospirosis",
+    "step": "2. Sj\u00f6gren\u2019s syndrome-related aseptic meningitis was considered \u2014 \u201cFollowing intravenous dexamethasone for 2 weeks, and after one month of treatment, the patient\u2019s CSF white blood cell count returned to normal levels, while protein levels remained elevated and glucose levels remained low.\u201d"
+   }
+  ],
+  "response": {
+   "text": "**TOP 10 DIAGNOSES**  \n1. Undiagnosed pheochromocytoma with intra\u2011operative catecholamine surge  \n2. Inadequate anesthetic depth / painful surgical stimulation causing a massive sympathetic response  \n3. Local anesthetic systemic toxicity (ropivacaine\u202f+\u202fepinephrine) producing cardiovascular instability  \n4. Malignant hyperthermia triggered by isoflurane (early hyper\u2011dynamic phase)  \n5. Thyroid storm in a patient with hypothyroidism on replacement therapy  \n6. Carotid\u2011sinus or vagal reflex from neck manipulation / interscalene block leading to initial bradycardia\u2011hypotension  \n7. Anaphylactic reaction to a drug or latex (early hypotension with later biphasic hypertension)  \n8. Acute coronary ischemia with hemodynamic fluctuations (ischemia\u2011induced hypotension followed by reflex hypertension)  \n9. Pulmonary embolism causing sudden hypotension and subsequent reflex tachycardia/hypertension  \n10. Sympathetic over\u2011activity from massive irrigation\u2011fluid absorption or shoulder\u2011surgery\u2011related catecholamine release (non\u2011specific \u201csurgical stress\u201d hypertension)",
+   "raw": "**TOP 10 DIAGNOSES**  \n1. Undiagnosed pheochromocytoma with intra\u2011operative catecholamine surge  \n2. Inadequate anesthetic depth / painful surgical stimulation causing a massive sympathetic response  \n3. Local anesthetic systemic toxicity (ropivacaine\u202f+\u202fepinephrine) producing cardiovascular instability  \n4. Malignant hyperthermia triggered by isoflurane (early hyper\u2011dynamic phase)  \n5. Thyroid storm in a patient with hypothyroidism on replacement therapy  \n6. Carotid\u2011sinus or vagal reflex from neck manipulation / interscalene block leading to initial bradycardia\u2011hypotension  \n7. Anaphylactic reaction to a drug or latex (early hypotension with later biphasic hypertension)  \n8. Acute coronary ischemia with hemodynamic fluctuations (ischemia\u2011induced hypotension followed by reflex hypertension)  \n9. Pulmonary embolism causing sudden hypotension and subsequent reflex tachycardia/hypertension  \n10. Sympathetic over\u2011activity from massive irrigation\u2011fluid absorption or shoulder\u2011surgery\u2011related catecholamine release (non\u2011specific \u201csurgical stress\u201d hypertension)",
+   "usage": {
+    "prompt": 1417,
+    "completion": 1766,
+    "total": 3183
+   },
+   "cached": false
+  }
+ },
+ "114": {
+  "case_id": 114,
+  "gold_diagnosis": "vertebral hemangioma",
+  "retrieved_reasoning": [
+   {
+    "score": 0.1348,
+    "case_id": 1607,
+    "diagnosis": "prostate carcinoma",
+    "step": "2. Metastatic prostate carcinoma was considered given his history of prostate cancer and the combination of a para-aortic mass with osteolytic bone lesions and was confirmed by tissue sampling (\u201cA CT scan of the chest, abdomen, and pelvis showed para-aortic soft tissue mass around the infrarenal abdominal aorta, lytic lesions within the pelvis, and multiple lytic lesions in L4 and L5 vertebral bodies causing spinal compression\u201d; \u201cbone sample showed evidence of metastatic carcinoma, likely prosta"
+   },
+   {
+    "score": 0.1087,
+    "case_id": 5042,
+    "diagnosis": "acute hemorrhagic encephalomyelitis",
+    "step": "3. Embolic infarcts or primary CNS vasculitis were unlikely given lesion locations and imaging progression \u2014 \u201cThe flocculus lesions and spinal cord lesions were unlikely locations for ischemic infarctions and this diagnosis was considered unlikely. Further, the subsequent progressive enlargement of brain lesions and the normal CT angiography were not consistent with vasculitis.\u201d"
+   },
+   {
+    "score": 0.1064,
+    "case_id": 9028,
+    "diagnosis": "RathkesCleftCyst",
+    "step": "3. Rathke cleft cyst was considered given the presence of an intracystic T2-hypointense nodule with rim enhancement on MRI \u2014 \u201cThese findings imply the potential occurrence of hemorrhage in \u2026 Rathke cleft cyst (RCC).\u201d It was confirmed by identification of ciliated epithelial lining and mucinous contents on histology \u2014 \u201cOn histological examination, the lesion was a sellar cyst with epithelial linings which was suggestive of RCC\u2026\u201d"
+   },
+   {
+    "score": 0.1022,
+    "case_id": 9576,
+    "diagnosis": "splenic hamartoma",
+    "step": "1. Splenic hamartoma was considered because \u201cUltrasonography revealed splenomegaly ... and a solid, hypoechoic mass ... Color Doppler ultrasound demonstrated blood flow within the mass ... Contrast\u2010enhanced CT showed heterogeneous enhancement of the mass in the arterial phase,\u201d findings compatible with a benign vascular splenic lesion."
+   },
+   {
+    "score": 0.1007,
+    "case_id": 7215,
+    "diagnosis": "Spinal epidural cavernous hemangioma",
+    "step": "1. Lumbar disc herniation was initially considered, but MRI revealed a distinct epidural mass rather than disc material \u2014 \u201cMRI showed obvious compression of the spinal cord at the level of L2\u20133, and an oval-shaped mass was seen in the dorsal aspect of the spinal canal with clear borders, smooth edges and intact periosteum.\u201d"
+   },
+   {
+    "score": 0.1,
+    "case_id": 7325,
+    "diagnosis": "Extramedullary hematopoiesis",
+    "step": "1. A new renal neoplasm was considered given the appearance of solid infiltrative renal masses \u2014 \u201cRadiological features were suggestive of new neoplasm or EMH\u201d \u2014 but was excluded when follow-up MR examination after 6 months showed no change and confirmed EMH \u2014 \u201cThe follow-up MR examination, performed 6 months later, reported, unchanged, the radiological pattern of these lesions \u2026 and the suspected diagnosis of EMH was confirmed.\u201d"
+   },
+   {
+    "score": 0.0986,
+    "case_id": 647,
+    "diagnosis": "Hirayama disease",
+    "step": "3. Dynamic cervical cord compression on flexion MRI supported Hirayama disease over other static compressive or degenerative myelopathies \u2014 \u201cSpinal MRI ... showed flattening of the lower cervical cord at vertebral levels C5 to C7 on sagittal images in neutral position ... and in neck flexion ... Also a slight signal hyperintensity in the ventral myelon can be seen extending from vertebral levels C5 to C7.\u201d"
+   },
+   {
+    "score": 0.0985,
+    "case_id": 1282,
+    "diagnosis": "Ischiofemoral impingement syndrome",
+    "step": "2. Lumbar spinal stenosis was considered due to hip and leg pain but excluded since \u201cMRI findings typically reveal narrowing of the spinal canal or compression of nerve roots, with no changes in the ischiofemoral space.\u201d"
+   }
+  ],
+  "response": {
+   "text": "TOP 10 DIAGNOSES  \n1. Aggressive vertebral hemangioma of T10  \n2. Ewing sarcoma involving the thoracic vertebral body  \n3. Metastatic neuroblastoma (or other pediatric solid\u2011tumor metastasis) to the spine  \n4. Primary spinal lymphoma  \n5. Osteoblastoma of the vertebral body with epidural extension  \n6. Aneurysmal bone cyst of T10 with secondary epidural mass  \n7. Langerhans\u2011cell histiocytosis (eosinophilic granuloma) of the thoracic vertebra  \n8. Spinal epidural cavernous hemangioma with vertebral involvement  \n9. Infectious spondylodiscitis/vertebral osteomyelitis (e.g., tuberculous or pyogenic)  \n10. Paravertebral neurogenic tumor (schwannoma/nerve\u2011sheath tumor) causing vertebral erosion.",
+   "raw": "TOP 10 DIAGNOSES  \n1. Aggressive vertebral hemangioma of T10  \n2. Ewing sarcoma involving the thoracic vertebral body  \n3. Metastatic neuroblastoma (or other pediatric solid\u2011tumor metastasis) to the spine  \n4. Primary spinal lymphoma  \n5. Osteoblastoma of the vertebral body with epidural extension  \n6. Aneurysmal bone cyst of T10 with secondary epidural mass  \n7. Langerhans\u2011cell histiocytosis (eosinophilic granuloma) of the thoracic vertebra  \n8. Spinal epidural cavernous hemangioma with vertebral involvement  \n9. Infectious spondylodiscitis/vertebral osteomyelitis (e.g., tuberculous or pyogenic)  \n10. Paravertebral neurogenic tumor (schwannoma/nerve\u2011sheath tumor) causing vertebral erosion.",
+   "usage": {
+    "prompt": 1378,
+    "completion": 909,
+    "total": 2287
+   },
+   "cached": false
+  }
+ },
+ "25": {
+  "case_id": 25,
+  "gold_diagnosis": "acute disseminated encephalomyelitis",
+  "retrieved_reasoning": [
+   {
+    "score": 0.1032,
+    "case_id": 1566,
+    "diagnosis": "Peri-lead edema",
+    "step": "1. Infectious brain abscess was considered given the annular enhancement but excluded by absence of systemic infection and negative cultures \u2014 \u201cIf CE is caused by brain abscess, patients typically show systemic signs of infection\u2026 Tests for infection showed mild elevation of C\u2010reactive protein\u2026 Blood cultures and analysis of cerebrospinal fluid were unrevealing. Thus, an infectious cause was regarded unlikely.\u201d"
+   },
+   {
+    "score": 0.0903,
+    "case_id": 4392,
+    "diagnosis": "Amphetamine intoxication",
+    "step": "2. Bacterial meningitis was considered due to altered mental status and hyperpyrexia, but CSF was unremarkable \u2014 \u201canalysis of the CSF sample revealed no leukocytosis; total protein level and the CSF to serum glucose were also normal\u2026latex agglutinin rapid diagnostic tests for N. meningitidis, S. pneumoniae, and H. influenzae were all negative.\u201d"
+   },
+   {
+    "score": 0.0903,
+    "case_id": 994,
+    "diagnosis": "Neuroleptic malignant syndrome",
+    "step": "2. Systemic and central nervous system infection \u2014 \u201cSystemic and central nervous system infection were also considered in the differential diagnosis; however, cerebrospinal fluid analysis, a chest X-ray, and blood and urine cultures were all within normal limits.\u201d"
+   },
+   {
+    "score": 0.089,
+    "case_id": 11332,
+    "diagnosis": "acute cerebellitis",
+    "step": "1. Bacterial meningitis was excluded \u2014 \u201cCerebrospinal fluid [CSF] was clear and colorless with an opening pressure of 10 cm of H2O and its examination showed normal cell counts; also protein and glucose levels were normal. CSF cultures were bacteriologically sterile.\u201d"
+   },
+   {
+    "score": 0.0861,
+    "case_id": 2497,
+    "diagnosis": "Organizing pneumonia",
+    "step": "5. COVID-19\u2013associated secondary organizing pneumonia was suspected because \u2014 \u201cCT imaging revealed that the bilateral GGOs observed earlier had progressed to lung consolidation, and there were no new GGOs \u2026 Furthermore, her serum SP-D level was higher than the level on admission.\u201d"
+   },
+   {
+    "score": 0.085,
+    "case_id": 2666,
+    "diagnosis": "Cryptococcosis",
+    "step": "3. Disseminated cryptococcal infection with CNS involvement was contemplated but unsupported by CSF studies or cultures \u2014 \u201cA lumbar puncture revealed cerebrospinal fluid with no white cells, and India ink stain revealed no Cryptococcus organisms. Cryptococcus were not grown in the cerebrospinal fluid, blood, urine, and sputum culture.\u201d"
+   },
+   {
+    "score": 0.0833,
+    "case_id": 10080,
+    "diagnosis": "Rasmussen encephalitis",
+    "step": "1. Infectious encephalitis was considered but excluded \u2014 \u201cCerebrospinal fluid analysis showed 1 WBC/mm3 with normal glucose, protein, and lactate levels \u2026 viral serologies (VZV, CMV, hepatitis B and C) [were normal].\u201d"
+   },
+   {
+    "score": 0.0833,
+    "case_id": 12446,
+    "diagnosis": "OvarianInguinalHernia",
+    "step": "2. Appendicitis was made less likely by the absence of laboratory evidence of inflammation \u2014 \u201cA complete blood count (CBC) with differentials, C-reactive protein (CRP), and a urine analysis were normal.\u201d"
+   }
+  ],
+  "response": {
+   "text": "TOP 10 DIAGNOSES\n1. Acute disseminated encephalomyelitis (post\u2011vaccination demyelinating encephalitis)  \n2. Bickerstaff brainstem encephalitis (anti\u2011GQ1b antibody\u2013mediated GBS variant)  \n3. MOG\u2011IgG\u2013associated demyelinating disease (brainstem encephalitis)  \n4. Neuromyelitis optica spectrum disorder (AQP4\u2011IgG positive)  \n5. Clinically isolated syndrome of multiple sclerosis with brainstem plaque  \n6. Acute brainstem infarction (ischemic stroke) \u2013 small\u2011vessel or vasculitic etiology  \n7. Herpes simplex virus encephalitis with brainstem involvement  \n8. Primary central nervous system vasculitis  \n9. Neurosarcoidosis affecting the brainstem  \n10. Brainstem abscess or tuberculous granuloma (infectious)",
+   "raw": "TOP 10 DIAGNOSES\n1. Acute disseminated encephalomyelitis (post\u2011vaccination demyelinating encephalitis)  \n2. Bickerstaff brainstem encephalitis (anti\u2011GQ1b antibody\u2013mediated GBS variant)  \n3. MOG\u2011IgG\u2013associated demyelinating disease (brainstem encephalitis)  \n4. Neuromyelitis optica spectrum disorder (AQP4\u2011IgG positive)  \n5. Clinically isolated syndrome of multiple sclerosis with brainstem plaque  \n6. Acute brainstem infarction (ischemic stroke) \u2013 small\u2011vessel or vasculitic etiology  \n7. Herpes simplex virus encephalitis with brainstem involvement  \n8. Primary central nervous system vasculitis  \n9. Neurosarcoidosis affecting the brainstem  \n10. Brainstem abscess or tuberculous granuloma (infectious)",
+   "usage": {
+    "prompt": 1343,
+    "completion": 1280,
+    "total": 2623
+   },
+   "cached": false
+  }
+ }
+}

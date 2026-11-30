@@ -1,0 +1,141 @@
+{
+ "654": {
+  "case_id": 654,
+  "gold_diagnosis": "epinephrine toxicity",
+  "diagnoses": [],
+  "text": "",
+  "web_results": [
+   {
+    "title": "International Consensus Statement on Obstructive Sleep Apnea",
+    "body": "Evaluation and interpretation of the literature on obstructive sleep apnea (OSA) allows for consolidation and determination of the key factors important for clinical management of the adult OSA patient. Toward this goal, an international ...",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10359192/"
+   },
+   {
+    "title": "2 Obesity hypoventilation syndrome | Obstructive sleep apnoea ...",
+    "body": "Aug 20, 2021 \u00b7 This guideline covers the diagnosis and management of obstructive sleep apnoea/hypopnoea syndrome (OSAHS), obesity hypoventilation syndrome (OHS) and chronic obstructive pulmonary disease with OSAHS (COPD\u2013OSAHS overlap syndrome) in people over 16.",
+    "url": "https://www.nice.org.uk/guidance/ng202/chapter/2-Obesity-hypoventilation-syndrome"
+   },
+   {
+    "title": "Obstructive Sleep Apnea (OSA) Treatment & Management - Medscape",
+    "body": "Jul 21, 2017 \u00b7 Because obesity is a major risk factor for OSA, weight reduction decreases OSA severity. The treatment approach to sleep-disordered breathing (SDB) is not complete if weight reduction is not...",
+    "url": "https://emedicine.medscape.com/article/295807-treatment"
+   },
+   {
+    "title": "The assessment and management of obstructive sleep apnoea ...",
+    "body": "Jul 1, 2023 \u00b7 An acute medicine registrar reviews a 48-year-old man who is in the emergency department following a 3-day history of shortness of breath and a cough. His family has noticed that he has become more drowsy over the last 24 hours.",
+    "url": "https://www.sciencedirect.com/science/article/pii/S1470211824045858"
+   },
+   {
+    "title": "Obesity Hypoventilation Syndrome and Obstructive Sleep Apnea",
+    "body": "A 51-year-old morbidly obese man with mild persistent asthma presents for a yearly visit in the pulmonary clinic. He denies any recent wheezing, cough, or shortness of breath, but complains of fatigue that has been slowly worsening over the past year.",
+    "url": "https://apccmpd.memberclicks.net/assets/AmbulatoryCareWorkgroup/Year_2_Scripts/15+Obesity+Hypoventilation+Syndrome+and+Obstructive+Sleep+Apnea+2026+Final.pdf"
+   }
+  ],
+  "usage": {
+   "prompt": 1246,
+   "completion": 1200,
+   "total": 2446
+  },
+  "cached": true
+ },
+ "114": {
+  "case_id": 114,
+  "gold_diagnosis": "vertebral hemangioma",
+  "diagnoses": [
+   "Aggressive vertebral hemangioma",
+   "Ewing sarcoma of the thoracic spine",
+   "Primary spinal lymphoma",
+   "Metastatic neuroblastoma (or other pediatric solid\u2011tumor metastasis)",
+   "Osteoblastoma",
+   "Aneurysmal bone cyst (ABC)",
+   "Langerhans\u2011cell histiocytosis (eosinophilic granuloma) of the spine",
+   "Metastatic osteosarcoma (or other bone\u2011sarcoma metastasis)",
+   "Spinal arteriovenous malformation (AVM) with associated hemorrhagic/vascular mass",
+   "Infectious spondylodiscitis with epidural abscess"
+  ],
+  "text": "**TOP 10 DIAGNOSES**\n\n1. **Aggressive vertebral hemangioma** \u2013 classic \u201cpolka\u2011dot\u201d thickened trabeculae on CT, serpentine flow\u2011voids on MRI, avid enhancement, epidural extension and cord compression in a teenager.  \n\n2. **Ewing sarcoma of the thoracic spine** \u2013 common in adolescents, destructive vertebral body lesion with soft\u2011tissue mass, can show heterogeneous T2 signal and enhancement; may mimic a vascular lesion.  \n\n3. **Primary spinal lymphoma** \u2013 can present as a solitary vertebral body mass with epidural spread, intense enhancement, and diffusion facilitation; less common in this age group but a key consideration.  \n\n4. **Metastatic neuroblastoma (or other pediatric solid\u2011tumor metastasis)** \u2013 neuroblastoma frequently seeds the spine; lesions are often lytic with soft\u2011tissue extension and can enhance avidly.  \n\n5. **Osteoblastoma** \u2013 expansile vertebral body tumor in adolescents, may have a mixed lytic\u2011sclerotic appearance and cause epidural compression; typically less vascular than a hemangioma.  \n\n6. **Aneurysmal bone cyst (ABC)** \u2013 expansile, multiloculated lesion with fluid\u2011level\u2011like signal on MRI; can involve the vertebral body and extend into the epidural space.  \n\n7. **Langerhans\u2011cell histiocytosis (eosinophilic granuloma) of the spine** \u2013 solitary vertebral body lesion in children, may cause vertebral collapse and soft\u2011tissue mass; usually less vascular.  \n\n8. **Metastatic osteosarcoma (or other bone\u2011sarcoma metastasis)** \u2013 rare in this age but can produce a destructive vertebral lesion with soft\u2011tissue component and strong enhancement.  \n\n9. **Spinal arteriovenous malformation (AVM) with associated hemorrhagic/vascular mass** \u2013 prominent flow voids and enlarged segmental arteries can mimic a tumor; however, the solid enhancing component makes a true AVM less likely.  \n\n10. **Infectious spondylodiscitis with epidural abscess** \u2013 can cause vertebral destruction, paravertebral soft\u2011tissue mass, and cord compression; absence of systemic signs makes this the least likely but still a differential.",
+  "web_results": [
+   {
+    "title": "Pediatric Asthma Differential Diagnoses - Medscape",
+    "body": "Differential Diagnoses: Asthma, which occurs in adult and pediatric patients, is a chronic inflammatory disorder of the airways characterized by an obstruction of airflow.",
+    "url": "https://emedicine.medscape.com/article/1000997-differential"
+   },
+   {
+    "title": "Asthma: Differential Diagnosis and Comorbidities - Frontiers",
+    "body": "Oct 3, 2018 \u00b7 Childhood asthma remains a multifactorial disease with heterogeneous clinical phenotype and complex genetic inheritance.",
+    "url": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2018.00276/full"
+   },
+   {
+    "title": "Pediatric Asthma Clinical Presentation: History, Physical ...",
+    "body": "May 5, 2026 \u00b7 Presentation: Asthma, which occurs in adult and pediatric patients, is a chronic inflammatory disorder of the airways characterized by an obstruction of airflow. Among children and adolescents...",
+    "url": "https://emedicine.medscape.com/article/1000997-clinical"
+   },
+   {
+    "title": "Difficult-to-control asthma in 13-year-old boy",
+    "body": "A 13-year-old Caucasian boy with a long-standing history of poorly controlled asthma was referred for evaluation in the pediatric pulmonary clinic. He had daily symptoms of cough, wheezing, and shortness of breath.",
+    "url": "https://www.thoracic.org/professionals/clinical-resources/clinical-cases/difficult-to-control-asthma-in-13-year-old-boy.php"
+   },
+   {
+    "title": "Differential Diagnosis of Asthma - PMC",
+    "body": "Given the increased mortality in delaying the diagnosis until the active vasculitis phase, clinicians should keep the diagnosis of Churg-Strauss in the differential diagnosis of asthma (D\u2019Cruz 1999; Aguilar 2014).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7123211/"
+   }
+  ],
+  "usage": {
+   "prompt": 967,
+   "completion": 992,
+   "total": 1959
+  },
+  "cached": true
+ },
+ "25": {
+  "case_id": 25,
+  "gold_diagnosis": "acute disseminated encephalomyelitis",
+  "diagnoses": [
+   "Acute disseminated encephalomyelitis (ADEM)",
+   "Bickerstaff brain\u2011stem encephalitis (GBS spectrum variant)",
+   "Acute ischemic brain\u2011stem stroke (pontine/medullary infarction)",
+   "Neuromyelitis optica spectrum disorder (brain\u2011stem\u2013predominant lesions)",
+   "Viral brain\u2011stem encephalitis (e.g., HSV, enterovirus, other neurotropic viruses)",
+   "Multiple sclerosis",
+   "Central pontine myelinolysis",
+   "Paraneoplastic brain\u2011stem encephalitis",
+   "Acute necrotizing encephalitis (e.g., ANE\u2011type post\u2011infectious)",
+   "Acute flaccid myelitis (atypical presentation with predominant brain\u2011stem involvement)"
+  ],
+  "text": "**TOP 10 DIAGNOSES**\n\n1. **Acute disseminated encephalomyelitis (ADEM) \u2013 post\u2011vaccination demyelinating encephalitis**  \n2. **Bickerstaff brain\u2011stem encephalitis (GBS spectrum variant)**  \n3. **Acute ischemic brain\u2011stem stroke (pontine/medullary infarction)**  \n4. **Neuromyelitis optica spectrum disorder (brain\u2011stem\u2013predominant lesions)**  \n5. **Viral brain\u2011stem encephalitis (e.g., HSV, enterovirus, other neurotropic viruses)**  \n6. **Multiple sclerosis \u2013 acute brain\u2011stem relapse**  \n7. **Central pontine myelinolysis**  \n8. **Paraneoplastic brain\u2011stem encephalitis**  \n9. **Acute necrotizing encephalitis (e.g., ANE\u2011type post\u2011infectious)**  \n10. **Acute flaccid myelitis (atypical presentation with predominant brain\u2011stem involvement)**",
+  "web_results": [
+   {
+    "title": "In a previously healthy 37\u2011year\u2011old man with a 4\u2011day history ...",
+    "body": "Feb 14, 2026 \u00b7 Healthcare providers should verify all information against primary literature and current practice standards before application in patient care. Dr.Oracle assumes no liability for clinical decisions based on this content.",
+    "url": "https://www.droracle.ai/articles/849864/in-a-previously-healthy-37yearold-man-with-a-4day"
+   },
+   {
+    "title": "Evaluation of the adult with acute weakness in the emergency ...",
+    "body": "May 7, 2026 \u00b7 Ischemic stroke \u2013 Sudden loss of focal brain function is the core feature of the onset of ischemic stroke. This may manifest as acute, focal, unilateral weakness or paralysis in the face, upper extremity, or lower extremity, or as difficulty with coordination and gait.",
+    "url": "https://www.uptodate.com/contents/evaluation-of-the-adult-with-acute-weakness-in-the-emergency-department"
+   },
+   {
+    "title": "Signs and Symptoms of Acute Flaccid Myelitis",
+    "body": "Jun 4, 2024 \u00b7 Sudden onset of arm or leg weakness, loss of muscle tone, and loss of reflexes are the most common symptoms. Seek medical care right away if you or your child develops any of these symptoms.",
+    "url": "https://www.cdc.gov/acute-flaccid-myelitis/signs-symptoms/index.html"
+   },
+   {
+    "title": "Practical approach to the patient with acute neuromuscular ...",
+    "body": "Acute neuromuscular paralysis (ANMP) is a clinical syndrome characterized by rapid onset muscle weakness progressing to maximum severity within several days to weeks (less than 4 wk).",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5535318/"
+   },
+   {
+    "title": "General Approach to Weakness - Emergency Medicine Clinics",
+    "body": "Sep 13, 2025 \u00b7 Begin by asking about the nature and pattern of the weakness\u2014whether it affects one side or both, when it began, and how it has changed over time. Determine whether symptoms fluctuate, remain constant, or follow a specific pattern.",
+    "url": "https://www.emed.theclinics.com/article/S0733-8627(25)00068-9/fulltext"
+   }
+  ],
+  "usage": {
+   "prompt": 1156,
+   "completion": 996,
+   "total": 2152
+  },
+  "cached": true
+ }
+}

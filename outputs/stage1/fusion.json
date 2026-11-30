@@ -1,0 +1,1030 @@
+{
+ "654": {
+  "case_id": 654,
+  "gold_diagnosis": "epinephrine toxicity",
+  "final_diagnoses": [
+   {
+    "diagnosis": "Malignant hyperthermia",
+    "score": 25.0,
+    "agent_support": 3,
+    "supporting_agents": [
+     "baseline",
+     "soap",
+     "rag_case"
+    ]
+   },
+   {
+    "diagnosis": "Local anesthetic systemic toxicity (LAST)",
+    "score": 15.0,
+    "agent_support": 2,
+    "supporting_agents": [
+     "soap",
+     "rag_case"
+    ]
+   },
+   {
+    "diagnosis": "Thyroid storm",
+    "score": 13.0,
+    "agent_support": 3,
+    "supporting_agents": [
+     "baseline",
+     "soap",
+     "rag_case"
+    ]
+   },
+   {
+    "diagnosis": "Intra\u2011operative catecholamine surge (sympathetic storm)",
+    "score": 10.0,
+    "agent_support": 1,
+    "supporting_agents": [
+     "baseline"
+    ]
+   },
+   {
+    "diagnosis": "Intra\u2011operative sympathetic surge (reflex hypertension) from shoulder arthroscopy irrigation",
+    "score": 10.0,
+    "agent_support": 1,
+    "supporting_agents": [
+     "soap"
+    ]
+   },
+   {
+    "diagnosis": "Pheochromocytoma (catecholamine\u2011crisis)",
+    "score": 10.0,
+    "agent_support": 1,
+    "supporting_agents": [
+     "rag_case"
+    ]
+   },
+   {
+    "diagnosis": "Undiagnosed pheochromocytoma with intra\u2011operative catecholamine surge",
+    "score": 10.0,
+    "agent_support": 1,
+    "supporting_agents": [
+     "rag_reasoning"
+    ]
+   },
+   {
+    "diagnosis": "Inadequate anesthetic depth / painful surgical stimulation causing a massive sympathetic response",
+    "score": 9.0,
+    "agent_support": 1,
+    "supporting_agents": [
+     "rag_reasoning"
+    ]
+   },
+   {
+    "diagnosis": "Severe inadequately controlled nociceptive response to high\u2011pressure arthroscopic irrigation",
+    "score": 9.0,
+    "agent_support": 1,
+    "supporting_agents": [
+     "baseline"
+    ]
+   },
+   {
+    "diagnosis": "Inadequate depth of anesthesia / surgical pain response",
+    "score": 8.0,
+    "agent_support": 1,
+    "supporting_agents": [
+     "rag_case"
+    ]
+   }
+  ],
+  "agent_predictions": {
+   "baseline": [
+    "Intra\u2011operative catecholamine surge (sympathetic storm)",
+    "Severe inadequately controlled nociceptive response to high\u2011pressure arthroscopic irrigation",
+    "Vagal/Bezold\u2011Jarisch reflex causing transient hypotension\u2011bradycardia at incision",
+    "Malignant hyperthermia (early stage)",
+    "Local\u2011anesthetic systemic toxicity (LAST) from interscalene ropivacaine with epinephrine",
+    "Anaphylaxis to intra\u2011operative medication or latex",
+    "Acute coronary syndrome (ischemia\u2011induced hypertension)",
+    "Thyroid storm (undetected hyperthyroidism)",
+    "Fluid overload / pulmonary embolism secondary to irrigation fluid extravasation",
+    "Autonomic dysreflexia (unlikely without spinal cord injury but considered in differential)"
+   ],
+   "soap": [
+    "Intra\u2011operative sympathetic surge (reflex hypertension) from shoulder arthroscopy irrigation",
+    "Malignant hyperthermia",
+    "Local anesthetic systemic toxicity (LAST)",
+    "Anaphylaxis to intra\u2011operative medication or irrigation fluid",
+    "Undiagnosed pheochromocytoma with catecholamine release triggered by surgical stress",
+    "Thyroid storm (in a patient with hypothyroidism)",
+    "Acute pain\u2011mediated sympathetic response (inadequate analgesia)",
+    "Hypercapnia\u2011induced sympathetic activation (unlikely with fluid arthroscopy)",
+    "Myocardial ischemia or acute coronary syndrome presenting with hypertension and tachycardia",
+    "Sepsis\u2011related hyperdynamic response (early intra\u2011operative)"
+   ],
+   "rag_case": [
+    "Pheochromocytoma (catecholamine\u2011crisis)",
+    "Malignant hyperthermia",
+    "Inadequate depth of anesthesia / surgical pain response",
+    "Local anesthetic systemic toxicity (LAST)",
+    "Anaphylaxis to irrigation fluid or medication",
+    "Thyroid storm",
+    "Autonomic dysreflexia",
+    "High\u2011pressure irrigation\u2011induced catecholamine surge",
+    "Acute systemic inflammatory response (sepsis/SIRS)",
+    "Drug\u2011induced paradoxical hypertension (phenylephrine rebound)"
+   ],
+   "rag_reasoning": [
+    "Undiagnosed pheochromocytoma with intra\u2011operative catecholamine surge",
+    "Inadequate anesthetic depth / painful surgical stimulation causing a massive sympathetic response",
+    "Local anesthetic systemic toxicity (ropivacaine\u202f+\u202fepinephrine) producing cardiovascular instability",
+    "Malignant hyperthermia triggered by isoflurane (early hyper\u2011dynamic phase)",
+    "Thyroid storm in a patient with hypothyroidism on replacement therapy",
+    "Carotid\u2011sinus or vagal reflex from neck manipulation / interscalene block leading to initial bradycardia\u2011hypotension",
+    "Anaphylactic reaction to a drug or latex (early hypotension with later biphasic hypertension)",
+    "Acute coronary ischemia with hemodynamic fluctuations (ischemia\u2011induced hypotension followed by reflex hypertension)",
+    "Pulmonary embolism causing sudden hypotension and subsequent reflex tachycardia/hypertension",
+    "Sympathetic over\u2011activity from massive irrigation\u2011fluid absorption or shoulder\u2011surgery\u2011related catecholamine release (non\u2011specific \u201csurgical stress\u201d hypertension)"
+   ],
+   "web_agent": []
+  }
+ },
+ "114": {
+  "case_id": 114,
+  "gold_diagnosis": "vertebral hemangioma",
+  "final_diagnoses": [
+   {
+    "diagnosis": "Aggressive vertebral hemangioma",
+    "score": 40.0,
+    "agent_support": 4,
+    "supporting_agents": [
+     "baseline",
+     "soap",
+     "rag_case",
+     "web_agent"
+    ]
+   },
+   {
+    "diagnosis": "Primary spinal lymphoma",
+    "score": 25.0,
+    "agent_support": 4,
+    "supporting_agents": [
+     "baseline",
+     "soap",
+     "rag_reasoning",
+     "web_agent"
+    ]
+   },
+   {
+    "diagnosis": "Aneurysmal bone cyst",
+    "score": 21.0,
+    "agent_support": 4,
+    "supporting_agents": [
+     "baseline",
+     "soap",
+     "rag_case",
+     "web_agent"
+    ]
+   },
+   {
+    "diagnosis": "Metastatic neuroblastoma (or other small\u2011round\u2011cell tumor)",
+    "score": 19.0,
+    "agent_support": 3,
+    "supporting_agents": [
+     "soap",
+     "rag_case",
+     "web_agent"
+    ]
+   },
+   {
+    "diagnosis": "Ewing sarcoma of the spine",
+    "score": 18.0,
+    "agent_support": 2,
+    "supporting_agents": [
+     "soap",
+     "rag_case"
+    ]
+   },
+   {
+    "diagnosis": "Langerhans\u2011cell histiocytosis (solitary vertebral lesion)",
+    "score": 13.0,
+    "agent_support": 2,
+    "supporting_agents": [
+     "baseline",
+     "rag_case"
+    ]
+   },
+   {
+    "diagnosis": "Osteoblastoma of the vertebral body",
+    "score": 13.0,
+    "agent_support": 2,
+    "supporting_agents": [
+     "baseline",
+     "soap"
+    ]
+   },
+   {
+    "diagnosis": "Osteoblastoma",
+    "score": 12.0,
+    "agent_support": 2,
+    "supporting_agents": [
+     "rag_case",
+     "web_agent"
+    ]
+   },
+   {
+    "diagnosis": "Aggressive vertebral hemangioma of T10",
+    "score": 10.0,
+    "agent_support": 1,
+    "supporting_agents": [
+     "rag_reasoning"
+    ]
+   },
+   {
+    "diagnosis": "Ewing sarcoma involving the thoracic vertebral body",
+    "score": 9.0,
+    "agent_support": 1,
+    "supporting_agents": [
+     "rag_reasoning"
+    ]
+   }
+  ],
+  "agent_predictions": {
+   "baseline": [
+    "Aggressive vertebral hemangioma",
+    "Ewing sarcoma / peripheral PNET of the spine",
+    "Osteoblastoma of the vertebral body",
+    "Aneurysmal bone cyst (ABC)",
+    "Langerhans\u2011cell histiocytosis (solitary vertebral lesion)",
+    "Metastatic solid tumor (e.g., neuroblastoma)",
+    "Primary spinal lymphoma",
+    "Paraganglioma / hemangiopericytoma of the vertebra",
+    "Benign (non\u2011aggressive) vertebral hemangioma",
+    "Infectious spondylodiscitis (tuberculous or pyogenic)"
+   ],
+   "soap": [
+    "Aggressive vertebral hemangioma",
+    "Ewing sarcoma of the spine",
+    "Metastatic neuroblastoma (or other pediatric solid\u2011tumor metastasis)",
+    "Langerhans cell histiocytosis involving the vertebra",
+    "Primary spinal lymphoma",
+    "Osteoblastoma of the vertebral body",
+    "Aneurysmal bone cyst",
+    "Osteosarcoma of the vertebra",
+    "Epidural abscess (infectious epidural mass)",
+    "Spinal meningioma (rare in children)"
+   ],
+   "rag_case": [
+    "Aggressive vertebral hemangioma",
+    "Ewing sarcoma of the spine",
+    "Primary bone lymphoma",
+    "Langerhans\u2011cell histiocytosis (vertebral eosinophilic granuloma)",
+    "Osteoblastoma",
+    "Aneurysmal bone cyst",
+    "Metastatic neuroblastoma (or other small\u2011round\u2011cell tumor)",
+    "Paraganglioma (dumb\u2011bell type) with vertebral involvement",
+    "Hemangiopericytoma / solitary fibrous tumor of the spine",
+    "Juvenile vertebral osteosarcoma"
+   ],
+   "rag_reasoning": [
+    "Aggressive vertebral hemangioma of T10",
+    "Ewing sarcoma involving the thoracic vertebral body",
+    "Metastatic neuroblastoma (or other pediatric solid\u2011tumor metastasis) to the spine",
+    "Primary spinal lymphoma",
+    "Osteoblastoma of the vertebral body with epidural extension",
+    "Aneurysmal bone cyst of T10 with secondary epidural mass",
+    "Langerhans\u2011cell histiocytosis (eosinophilic granuloma) of the thoracic vertebra",
+    "Spinal epidural cavernous hemangioma with vertebral involvement",
+    "Infectious spondylodiscitis/vertebral osteomyelitis (e.g., tuberculous or pyogenic)",
+    "Paravertebral neurogenic tumor (schwannoma/nerve\u2011sheath tumor) causing vertebral erosion."
+   ],
+   "web_agent": [
+    "Aggressive vertebral hemangioma",
+    "Ewing sarcoma of the thoracic spine",
+    "Primary spinal lymphoma",
+    "Metastatic neuroblastoma (or other pediatric solid\u2011tumor metastasis)",
+    "Osteoblastoma",
+    "Aneurysmal bone cyst (ABC)",
+    "Langerhans\u2011cell histiocytosis (eosinophilic granuloma) of the spine",
+    "Metastatic osteosarcoma (or other bone\u2011sarcoma metastasis)",
+    "Spinal arteriovenous malformation (AVM) with associated hemorrhagic/vascular mass",
+    "Infectious spondylodiscitis with epidural abscess"
+   ]
+  }
+ },
+ "25": {
+  "case_id": 25,
+  "gold_diagnosis": "acute disseminated encephalomyelitis",
+  "final_diagnoses": [
+   {
+    "diagnosis": "Acute disseminated encephalomyelitis (ADEM)",
+    "score": 50.0,
+    "agent_support": 5,
+    "supporting_agents": [
+     "baseline",
+     "soap",
+     "rag_case",
+     "rag_reasoning",
+     "web_agent"
+    ]
+   },
+   {
+    "diagnosis": "Neuromyelitis optica spectrum disorder (NMOSD)",
+    "score": 36.0,
+    "agent_support": 5,
+    "supporting_agents": [
+     "baseline",
+     "soap",
+     "rag_case",
+     "rag_reasoning",
+     "web_agent"
+    ]
+   },
+   {
+    "diagnosis": "Bickerstaff brainstem encephalitis (post\u2011infectious/immune)",
+    "score": 18.0,
+    "agent_support": 2,
+    "supporting_agents": [
+     "soap",
+     "rag_reasoning"
+    ]
+   },
+   {
+    "diagnosis": "Bickerstaff brain\u2011stem encephalitis (GBS spectrum variant)",
+    "score": 16.0,
+    "agent_support": 2,
+    "supporting_agents": [
+     "baseline",
+     "web_agent"
+    ]
+   },
+   {
+    "diagnosis": "Multiple sclerosis",
+    "score": 14.0,
+    "agent_support": 3,
+    "supporting_agents": [
+     "baseline",
+     "rag_case",
+     "web_agent"
+    ]
+   },
+   {
+    "diagnosis": "Viral brain\u2011stem encephalitis (HSV, enterovirus, etc.)",
+    "score": 11.0,
+    "agent_support": 2,
+    "supporting_agents": [
+     "rag_case",
+     "web_agent"
+    ]
+   },
+   {
+    "diagnosis": "Primary central nervous system vasculitis",
+    "score": 9.0,
+    "agent_support": 2,
+    "supporting_agents": [
+     "baseline",
+     "rag_reasoning"
+    ]
+   },
+   {
+    "diagnosis": "Brain\u2011stem encephalitis (Bickerstaff brain\u2011stem encephalitis / GBS variant)",
+    "score": 9.0,
+    "agent_support": 1,
+    "supporting_agents": [
+     "rag_case"
+    ]
+   },
+   {
+    "diagnosis": "Myelin oligodendrocyte glycoprotein antibody\u2011associated disease (brain\u2011stem encephalitis)",
+    "score": 9.0,
+    "agent_support": 1,
+    "supporting_agents": [
+     "baseline"
+    ]
+   },
+   {
+    "diagnosis": "Acute ischemic brain\u2011stem stroke (pontine/medullary infarction)",
+    "score": 8.0,
+    "agent_support": 1,
+    "supporting_agents": [
+     "web_agent"
+    ]
+   }
+  ],
+  "agent_predictions": {
+   "baseline": [
+    "Acute disseminated encephalomyelitis (post\u2011vaccination)",
+    "Myelin oligodendrocyte glycoprotein antibody\u2011associated disease (brain\u2011stem encephalitis)",
+    "Neuromyelitis optica spectrum disorder (AQP4\u2011positive)",
+    "Bickerstaff brain\u2011stem encephalitis (variant of Guillain\u2011Barr\u00e9)",
+    "Primary central nervous system vasculitis",
+    "Acute necrotizing encephalopathy",
+    "Multifocal brain\u2011stem ischemic infarcts (embolic)",
+    "Infectious rhombencephalitis (e.g., Listeria, viral)",
+    "Multiple sclerosis",
+    "Paraneoplastic brain\u2011stem encephalitis (anti\u2011Hu, anti\u2011Ma2, etc.)"
+   ],
+   "soap": [
+    "Acute disseminated encephalomyelitis (post\u2011vaccination)",
+    "Bickerstaff brainstem encephalitis (post\u2011infectious/immune)",
+    "Multiple acute brainstem ischemic infarcts (vascular)",
+    "Guillain\u2011Barr\u00e9 syndrome",
+    "Neuromyelitis optica spectrum disorder (brainstem lesions)",
+    "Acute multiple sclerosis relapse (brainstem\u2011predominant)",
+    "Infectious brainstem encephalitis (e.g., Listeria, HSV)",
+    "Paraneoplastic brainstem encephalitis (e.g., anti\u2011Hu, anti\u2011CRMP5)",
+    "Central pontine myelinolysis (osmotic demyelination)",
+    "Metabolic/toxic encephalopathy affecting the brainstem (e.g., thiamine deficiency, drug toxicity)"
+   ],
+   "rag_case": [
+    "Acute disseminated encephalomyelitis (ADEM)",
+    "Brain\u2011stem encephalitis (Bickerstaff brain\u2011stem encephalitis / GBS variant)",
+    "Neuromyelitis optica spectrum disorder (NMOSD)",
+    "Multiple sclerosis (MS)",
+    "Ischemic brain\u2011stem stroke (multiple small infarcts)",
+    "Viral brain\u2011stem encephalitis (HSV, enterovirus, etc.)",
+    "Paraneoplastic brain\u2011"
+   ],
+   "rag_reasoning": [
+    "Acute disseminated encephalomyelitis (post\u2011vaccination demyelinating encephalitis)",
+    "Bickerstaff brainstem encephalitis (anti\u2011GQ1b antibody\u2013mediated GBS variant)",
+    "MOG\u2011IgG\u2013associated demyelinating disease (brainstem encephalitis)",
+    "Neuromyelitis optica spectrum disorder (AQP4\u2011IgG positive)",
+    "Clinically isolated syndrome of multiple sclerosis with brainstem plaque",
+    "Acute brainstem infarction (ischemic stroke)",
+    "Herpes simplex virus encephalitis with brainstem involvement",
+    "Primary central nervous system vasculitis",
+    "Neurosarcoidosis affecting the brainstem",
+    "Brainstem abscess or tuberculous granuloma (infectious)"
+   ],
+   "web_agent": [
+    "Acute disseminated encephalomyelitis (ADEM)",
+    "Bickerstaff brain\u2011stem encephalitis (GBS spectrum variant)",
+    "Acute ischemic brain\u2011stem stroke (pontine/medullary infarction)",
+    "Neuromyelitis optica spectrum disorder (brain\u2011stem\u2013predominant lesions)",
+    "Viral brain\u2011stem encephalitis (e.g., HSV, enterovirus, other neurotropic viruses)",
+    "Multiple sclerosis",
+    "Central pontine myelinolysis",
+    "Paraneoplastic brain\u2011stem encephalitis",
+    "Acute necrotizing encephalitis (e.g., ANE\u2011type post\u2011infectious)",
+    "Acute flaccid myelitis (atypical presentation with predominant brain\u2011stem involvement)"
+   ]
+  }
+ },
+ "759": {
+  "case_id": 759,
+  "gold_diagnosis": "Hodgkin lymphoma",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "281": {
+  "case_id": 281,
+  "gold_diagnosis": "Functional mitral regurgitation",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "250": {
+  "case_id": 250,
+  "gold_diagnosis": "Thrombotic thrombocytopenic purpura",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "228": {
+  "case_id": 228,
+  "gold_diagnosis": "tuberculosis",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "142": {
+  "case_id": 142,
+  "gold_diagnosis": "thyroid adenocarcinoma",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "754": {
+  "case_id": 754,
+  "gold_diagnosis": "Paraneoplastic morphea",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "104": {
+  "case_id": 104,
+  "gold_diagnosis": "Nonrheumatic myocarditis",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "692": {
+  "case_id": 692,
+  "gold_diagnosis": "septic myocardial dysfunction",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "758": {
+  "case_id": 758,
+  "gold_diagnosis": "Calyceal rupture",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "558": {
+  "case_id": 558,
+  "gold_diagnosis": "Epithelioid hemangioendothelioma",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "89": {
+  "case_id": 89,
+  "gold_diagnosis": "Cryptococcoma",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "604": {
+  "case_id": 604,
+  "gold_diagnosis": "Lipoma",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "432": {
+  "case_id": 432,
+  "gold_diagnosis": "Multisystem Inflammatory Syndrome in Children",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "32": {
+  "case_id": 32,
+  "gold_diagnosis": "Caecal adenocarcinoma",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "30": {
+  "case_id": 30,
+  "gold_diagnosis": "microscopic polyangiitis",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "95": {
+  "case_id": 95,
+  "gold_diagnosis": "cemento-ossifying fibroma",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "223": {
+  "case_id": 223,
+  "gold_diagnosis": "Hepatocellularcarcinomawithbiliaryandneuroendocrinedifferentiation",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "238": {
+  "case_id": 238,
+  "gold_diagnosis": "Charcot spine",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "517": {
+  "case_id": 517,
+  "gold_diagnosis": "Intraosseous meningioma",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "616": {
+  "case_id": 616,
+  "gold_diagnosis": "Anaplastic thyroid carcinoma",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "27": {
+  "case_id": 27,
+  "gold_diagnosis": "Birt-Hogg-Dub\u00e8 syndrome",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "574": {
+  "case_id": 574,
+  "gold_diagnosis": "neonatal breast enlargement",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "203": {
+  "case_id": 203,
+  "gold_diagnosis": "Primary gastric choriocarcinoma",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "733": {
+  "case_id": 733,
+  "gold_diagnosis": "Disseminated histoplasmosis",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "665": {
+  "case_id": 665,
+  "gold_diagnosis": "Neuroendocrine tumor",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "718": {
+  "case_id": 718,
+  "gold_diagnosis": "paraproteinemic keratopathy",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "429": {
+  "case_id": 429,
+  "gold_diagnosis": "Bardet\u2010Biedl syndrome",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "225": {
+  "case_id": 225,
+  "gold_diagnosis": "Odontogenic cutaneous sinus tract",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "459": {
+  "case_id": 459,
+  "gold_diagnosis": "Cardiac myxoma",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "603": {
+  "case_id": 603,
+  "gold_diagnosis": "DrugInducedLupusErythematosus",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "284": {
+  "case_id": 284,
+  "gold_diagnosis": "hydrocephalus",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "828": {
+  "case_id": 828,
+  "gold_diagnosis": "hypothyroidism",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "890": {
+  "case_id": 890,
+  "gold_diagnosis": "oromandibular limb hypogenesis syndrome",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "6": {
+  "case_id": 6,
+  "gold_diagnosis": "Primary aldosteronism",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "777": {
+  "case_id": 777,
+  "gold_diagnosis": "transcatheter valve embolization and migration",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "825": {
+  "case_id": 825,
+  "gold_diagnosis": "non-small cell lung cancer",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "163": {
+  "case_id": 163,
+  "gold_diagnosis": "Heparin-induced thrombocytopenia",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "714": {
+  "case_id": 714,
+  "gold_diagnosis": "Breast carcinoma",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "348": {
+  "case_id": 348,
+  "gold_diagnosis": "Familial idiopathic basal ganglia calcification",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "159": {
+  "case_id": 159,
+  "gold_diagnosis": "neuropsychiatric systemic lupus erythematosus",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "220": {
+  "case_id": 220,
+  "gold_diagnosis": "Gaucher disease type 3C",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "781": {
+  "case_id": 781,
+  "gold_diagnosis": "Takotsubo cardiomyopathy",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "344": {
+  "case_id": 344,
+  "gold_diagnosis": "Celiac disease",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "94": {
+  "case_id": 94,
+  "gold_diagnosis": "Heart failure",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "389": {
+  "case_id": 389,
+  "gold_diagnosis": "Giant cell tumor of the breast",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "99": {
+  "case_id": 99,
+  "gold_diagnosis": "vanishing bone disease",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ },
+ "367": {
+  "case_id": 367,
+  "gold_diagnosis": "Type IIIb temporomandibular disorder",
+  "final_diagnoses": [],
+  "agent_predictions": {
+   "baseline": [],
+   "soap": [],
+   "rag_case": [],
+   "rag_reasoning": [],
+   "web_agent": []
+  }
+ }
+}
